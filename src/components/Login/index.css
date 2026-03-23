@@ -1,0 +1,110 @@
+.login-container {
+  background-color: #000000;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card-container {
+  box-shadow: 2px 2px 2px 2px #272727;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #272727;
+  min-width: 270px;
+  max-width: 330px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border-radius: 6px;
+}
+
+.webiste-logo {
+  height: 16px;
+  width: 65px;
+  margin-bottom: 20px;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  width: 230px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+}
+
+.label {
+  font-family: 'Roboto';
+  font-size: 10px;
+  color: #f1f5f9;
+  margin-bottom: 8px;
+}
+
+.input-box {
+  background-color: transparent;
+  font-family: 'Roboto';
+  font-size: 12px;
+  color: #f8fafc;
+  border: 1px solid #64748b;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  padding-left: 14px;
+  border-radius: 2px;
+}
+
+.login-btn {
+  font-family: 'Roboto';
+  font-size: 14px;
+  color: #ffffff;
+  background-color: #6366f1;
+  width: 100%;
+  border: none;
+  outline: none;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  border-radius: 6px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.error-msg {
+  font-family: 'Roboto';
+  font-size: 14px;
+  color: #ff0b37;
+}
+
+@media screen and (min-width: 768px) {
+  .login-card-container {
+    min-width: 380px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  .webiste-logo {
+    height: 43px;
+    width: 140px;
+    margin-bottom: 50px;
+  }
+  .input-container {
+    width: 300px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+  }
+  .label {
+    font-size: 11px;
+    margin-bottom: 8px;
+  }
+
+  .input-box {
+    font-size: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  .login-btn {
+    font-size: 12px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    margin-top: 20px;
+  }
+}

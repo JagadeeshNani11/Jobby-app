@@ -1,0 +1,44 @@
+.skill-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 50%;
+  margin-bottom: 20px;
+  padding-left: 0px;
+}
+
+.skill-img {
+  height: 25px;
+  width: 25px;
+}
+
+.skill-name {
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+  margin-left: 13px;
+}
+
+@media screen and (min-width: 768px) {
+  .skill-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 30%;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    padding-left: 0px;
+  }
+
+  .skill-img {
+    height: 50px;
+    width: 50px;
+  }
+
+  .skill-name {
+    font-size: 20px;
+    font-weight: 500;
+    margin-left: 13px;
+  }
+}
